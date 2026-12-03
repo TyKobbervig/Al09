@@ -144,3 +144,16 @@ I used class materials, supplied helper modules, testing, and AI assistance to b
 ## What I Learned
 
 This project helped me understand how recommendation systems can rank items using similarity measures such as Jaccard similarity and weighted scoring. It also showed how changing preferences can affect recommendations and how cryptographic hash functions can be used to verify that important metadata has not changed unexpectedly.
+
+## Instructor Comments
+
+### Quality Work
+
+- Your baseline and weighted recommendations explain the tie-break rule and show how emphasizing queues changes the shortlist.
+- Your stage-three notes correctly distinguish a metadata digest from evidence about a web page's authenticity or quality.
+- You disclosed AI assistance and noted that you checked the suggested logic against the assignment requirements.
+
+### Suggested Improvements
+
+- Add expected-result tests for the controlled missing-tag ranking and for unchanged recommendations after the title-only edit; also check invalid weights and the all-zero-weight case.
+- Add a brief note identifying _your own contribution_ to the paired work, as well as the pair decision.
